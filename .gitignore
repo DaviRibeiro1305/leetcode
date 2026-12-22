@@ -1,0 +1,10 @@
+# local drafts
+debug.py
+attempt_*.py
+
+# secrets
+.env
+
+# python
+__pycache__/
+.venv/
