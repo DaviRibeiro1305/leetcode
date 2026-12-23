@@ -4,6 +4,10 @@ class Solution:
         min_len = min(len(word1), len(word2))
         return "".join(merged) + word1[min_len:] + word2[min_len:]
 
-leetcode = Solution().mergeAlternately(word1="abc", word2="1234")
-print(leetcode)
 
+solve = Solution().mergeAlternately
+
+assert solve("abc", "pqr") == "apbqcr"
+assert solve("ab", "pqrs") == "apbqrs"
+assert solve("abcd", "pq") == "apbqcd"
+print("ok")

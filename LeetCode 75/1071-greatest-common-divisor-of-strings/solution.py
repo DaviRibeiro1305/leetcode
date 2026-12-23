@@ -8,5 +8,10 @@ class Solution:
             return ""
 
 
-leetcode = Solution().gcdOfStrings(str1="AAAA", str2="AA")
-print(leetcode)
+solve = Solution().gcdOfStrings
+
+assert solve("ABCABC", "ABC") == "ABC"
+assert solve("ABABAB", "ABAB") == "AB"
+assert solve("LEET", "CODE") == ""
+assert solve("AAAAAB", "AAA") == ""
+print("ok")
