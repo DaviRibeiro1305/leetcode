@@ -1,6 +1,7 @@
 # local drafts
 debug.py
 attempt_*.py
+descricao.md
 
 # secrets
 .env
