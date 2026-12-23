@@ -1,6 +1,6 @@
 # local drafts
 debug.py
-attempt_*.py
+draft*.py
 descricao.md
 
 # secrets
